@@ -1,8 +1,14 @@
 # yoko-77です
 
-- COACHTECH でWebアプリ開発を学習中です。
-- このページには、教材のハンズオンで作成した成果物をまとめています。
-- 
+- COACHTECH でWebアプリ開発を学習。
+- このページには、制作物と、教材のハンズオンで作成した成果物をまとめています。
+
+## 🚀 制作物
+要件書をもとに作成したリポジトリ。
+
+- [attendance-app](https://github.com/yoko-77/attendance-app) — 勤怠管理（模擬案件）：打刻、勤怠一覧、修正申請と承認、メール認証、CSV出力、勤怠レポート、公開API、自動テスト（Featureテスト）
+- [contact-form-app](https://github.com/yoko-77/contact-form-app) — お問い合わせフォーム（確認テスト）：入力・確認・送信、管理画面での一覧・検索・詳細・削除、タグ管理、ログイン認証、自動テスト（Feature・Unitテスト）
+
 ## 📂 学習成果物
 教材のハンズオンで作成したリポジトリ。
 
@@ -28,8 +34,7 @@
 - [11-2-8-task-crud-practice](https://github.com/yoko-77/11-2-8-task-crud-practice) — タスク管理APIのCRUD実装（GET / POST / PUT / DELETE）
 
 ### その他
-- [github-collab-practice](https://github.com/yoko-77/github-collab-practice) — Issue作成 → ブランチ → PR → レビュー → マージまで通し対応\
-  
+- [github-collab-practice](https://github.com/yoko-77/github-collab-practice) — Issue作成 → ブランチ → PR → レビュー → マージまで通し対応
 
 ## 🛠️ 学習した技術
 
@@ -46,7 +51,8 @@
 - Blade テンプレート
 
 **認証・認可・セキュリティ**
-- Laravel Fortify（認証）
+- Laravel Fortify（認証・メール認証）
+- Laravel Sanctum（APIのトークン認証）
 - Policy / Gate（認可）
 - カスタムミドルウェア
 - FormRequest / バリデーションルール
@@ -64,3 +70,5 @@
 **環境・ツール**
 - Docker / Laravel Sail
 - Git / GitHub
+- Mailpit（メールの送信確認）
+- Laravel Pint（コード整形）
